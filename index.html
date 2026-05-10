@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>ПрофНавигатор | IT‑профориентация</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">
+                <span class="logo__mark">⤴</span> ПрофНавигатор
+            </div>
+            <nav class="nav">
+                <a href="#about" class="nav__link">О нас</a>
+                <a href="#courses" class="nav__link">Курсы</a>
+                <a href="#steps" class="nav__link">Шаги</a>
+                <a href="#quiz" class="nav__link">Тест</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <h1 class="hero__title">Найди свою <span class="accent-text">IT‑траекторию</span></h1>
+                    <p class="hero__desc">Онлайн-школа «ПрофНавигатор» — тесты, курсы и живые треки для школьников и студентов 15–25 лет. От веб-разработки до кибербезопасности.</p>
+                    <a href="#quiz" class="btn btn--primary">Старт →</a>
+                </div>
+                <div class="hero__visual">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">IT-направлений</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">94%</div>
+                            <div class="stat-label">находят стажировку</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5000+</div>
+                            <div class="stat-label">выпускников</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">85%</div>
+                            <div class="stat-label">трудоустройство</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<section id="about" class="section">
+    <div class="container">
+        <div class="about-card">
+            <h2 class="section-title">О нас без воды</h2>
+            <p>«ПрофНавигатор» — команда практикующих IT-специалистов и профориентологов. Мы не читаем скучные лекции, а помогаем <strong>попробовать реальные задачи</strong>: сверстать страницу, настроить сервер, найти баг или нарисовать интерфейс. 5000+ учеников уже выбрали путь в digital.</p>
+            <div class="about__stats">
+                <div><span>5+</span> лет опыта</div>
+                <div><span>15</span> IT-направлений</div>
+                <div><span>85%</span> трудоустройство</div>
+            </div>
+            <p style="margin-top: 32px; font-size: 0.95rem; color: #5a7a6a; text-align: center; border-top: 1px solid #dce8e2; padding-top: 24px;">
+                После теста — разбор с куратором, во время курса — поддержка ментора.
+            </p>
+        </div>
+    </div>
+</section>
+
+        <section id="courses" class="section section--alt">
+            <div class="container">
+                <h2 class="section-title">Курсы, которые ведут в IT</h2>
+                <div class="cards-grid">
+                    <div class="course-card">
+                        <div class="course-card__icon">〈/〉</div>
+                        <h3 class="course-card__title">Веб-разработка</h3>
+                        <p class="course-card__desc">Полный цикл создания сайтов и веб-приложений: от вёрстки до серверной логики.</p>
+                        <div class="course-techs">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-tag">Frontend / Fullstack</span>
+                            <a href="#" class="course-link">Подробнее →</a>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card__icon">🛡</div>
+                        <h3 class="course-card__title">Информационная безопасность</h3>
+                        <p class="course-card__desc">Этичный хакинг, защита сетей, анализ уязвимостей и безопасная разработка.</p>
+                        <div class="course-techs">
+                            <span>Kali Linux</span>
+                            <span>Burp Suite</span>
+                            <span>Криптография</span>
+                            <span>Security+</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-tag">Pentest / SOC</span>
+                            <a href="#" class="course-link">Подробнее →</a>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card__icon">⚙</div>
+                        <h3 class="course-card__title">Системный администратор</h3>
+                        <p class="course-card__desc">Управление серверами, сетями и облачной инфраструктурой. Автоматизация рутины.</p>
+                        <div class="course-techs">
+                            <span>Linux</span>
+                            <span>Windows Server</span>
+                            <span>Docker</span>
+                            <span>Ansible</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-tag">DevOps / SRE</span>
+                            <a href="#" class="course-link">Подробнее →</a>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card__icon">◧</div>
+                        <h3 class="course-card__title">UX/UI & Дизайн</h3>
+                        <p class="course-card__desc">Создание удобных интерфейсов, прототипирование и дизайн-мышление.</p>
+                        <div class="course-techs">
+                            <span>Figma</span>
+                            <span>Adobe XD</span>
+                            <span>Дизайн-системы</span>
+                            <span>Tilda</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-tag">Продуктовый дизайн</span>
+                            <a href="#" class="course-link">Подробнее →</a>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card__icon">⎈</div>
+                        <h3 class="course-card__title">Data-аналитика</h3>
+                        <p class="course-card__desc">Работа с данными: сбор, очистка, визуализация и построение прогнозов.</p>
+                        <div class="course-techs">
+                            <span>Python</span>
+                            <span>SQL</span>
+                            <span>Pandas</span>
+                            <span>Tableau</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-tag">Big Data / BI</span>
+                            <a href="#" class="course-link">Подробнее →</a>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-card__icon">☁</div>
+                        <h3 class="course-card__title">Cloud & DevOps</h3>
+                        <p class="course-card__desc">Контейнеризация, CI/CD пайплайны и облачные платформы.</p>
+                        <div class="course-techs">
+                            <span>Docker</span>
+                            <span>K8s</span>
+                            <span>GitLab CI</span>
+                            <span>AWS/GCP</span>
+                        </div>
+                        <div class="course-footer">
+                            <span class="course-tag">Инфраструктура</span>
+                            <a href="#" class="course-link">Подробнее →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<section id="steps" class="section">
+    <div class="container">
+        <h2 class="section-title">4 шага к профессии</h2>
+        <div class="steps-row">
+            <div class="step">
+                <div class="step__number">01</div>
+                <h3>Пройти тест</h3>
+                <p>Короткий опросник, который выявит твои сильные стороны и предложит подходящие IT-направления.</p>
+            </div>
+            <div class="step">
+                <div class="step__number">02</div>
+                <h3>Получить разбор</h3>
+                <p>На основе результатов теста наш куратор подготовит персональные рекомендации и ответит на вопросы.</p>
+            </div>
+            <div class="step">
+                <div class="step__number">03</div>
+                <h3>Выбрать трек</h3>
+                <p>Курс с проектными работами, формированием портфолио и поддержкой ментора из индустрии.</p>
+            </div>
+            <div class="step">
+                <div class="step__number">04</div>
+                <h3>Старт в IT</h3>
+                <p>Поможем с резюме, портфолио и прохождением стажировки в компании-партнёре.</p>
+            </div>
+        </div>
+
+        <div class="curator-card">
+            <div class="curator-card__icon">💬</div>
+            <div class="curator-card__content">
+                <h3>Остались вопросы? Напиши куратору</h3>
+                <p>Поможем подобрать направление, расскажем о курсах и стажировках. Отвечаем в течение часа.</p>
+                <a href="#quiz" class="curator-card__btn">Связаться с куратором →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section id="quiz" class="section section--quiz">
+            <div class="container">
+                <h2 class="section-title">Профтест: какой IT-путь твой?</h2>
+                <p class="section-sub">Ответь на 5 вопросов — получи персональную рекомендацию.</p>
+                <div class="quiz-wrapper" id="quizRoot"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© 2026 Онлайн-школа «ПрофНавигатор» — выбор молодых, дерзких и умных.</p>
+            <p>Разработано для будущих айтишников</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
